@@ -1,0 +1,6 @@
+@Progetto_Venerdi_HostAddress = http://localhost:5250
+
+GET {{Progetto_Venerdi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
